@@ -186,7 +186,3 @@ addEventListener("keydown", function (e) {
 
 /* ---------- demos and 3D ---------- */
 initDemos();
-import("./bust.js").then(function (m) {
-  var ok = m.startHero($("#stage3d"), { photo: "assets/nusrat.jpg", reduce: reduce });
-  if (!ok) document.body.classList.add("no3d");
-}).catch(function () { document.body.classList.add("no3d"); });

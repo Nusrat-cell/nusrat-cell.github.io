@@ -9,7 +9,7 @@
 <meta property="og:description" content="Technology, business and people. Projects with live demos inside.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,11 +20,11 @@
 <header class="top" id="top">
   <a class="brand" href="#top"><span class="dot"></span>Nusrat Jaman</a>
   <nav id="mainnav">
-    <a href="#me">Me</a>
-    <a href="#work">Work</a>
-    <a href="#lab">Lab</a>
-    <a href="#dossier">Details</a>
-    <a href="#contact">Contact</a>
+    <a href="#me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About me</span></a>
+    <a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Work</span></a>
+    <a href="#lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6L4 19a2 2 0 002 3h12a2 2 0 002-3l-5-10V3M8 3h8"/></svg><span>Lab</span></a>
+    <a href="#dossier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6"/></svg><span>CV details</span></a>
+    <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a>
   </nav>
   <div class="tools">
     <button class="kbd" id="palette-btn" title="Jump to anything"><span>Jump to</span> <kbd>Ctrl K</kbd></button>
@@ -36,7 +36,24 @@
 
 <!-- HERO -->
 <section class="hero" id="hero">
-  <canvas id="stage3d" aria-hidden="true"></canvas>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 560 460" class="art">
+      <path d="M560 0v460H150L330 0z" fill="#0b2545"/>
+      <ellipse cx="470" cy="90" rx="62" ry="48" fill="#17a2a2" transform="rotate(-18 470 90)"/>
+      <circle cx="120" cy="330" r="64" fill="#cfe3f5"/>
+      <ellipse cx="440" cy="400" rx="70" ry="38" fill="#17a2a2" opacity=".85" transform="rotate(12 440 400)"/>
+      <g class="win">
+        <rect x="150" y="90" width="340" height="250" rx="16" fill="#fff" stroke="#0b2545" stroke-opacity=".12"/>
+        <rect x="150" y="90" width="340" height="34" rx="16" fill="#eef3f9"/><rect x="150" y="108" width="340" height="16" fill="#eef3f9"/>
+        <circle cx="170" cy="107" r="5" fill="#ff6b6b"/><circle cx="186" cy="107" r="5" fill="#f5b942"/><circle cx="202" cy="107" r="5" fill="#2fbf71"/>
+        <circle cx="205" cy="180" r="30" fill="#0b2545"/><text x="205" y="188" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="#fff">NJ</text>
+        <rect x="250" y="160" width="130" height="12" rx="6" fill="#0b2545"/><rect x="250" y="182" width="190" height="8" rx="4" fill="#c9d6e6"/><rect x="250" y="198" width="160" height="8" rx="4" fill="#c9d6e6"/>
+        <g class="bars"><rect x="180" y="300" width="28" height="20" rx="4" fill="#cfe3f5"/><rect x="220" y="282" width="28" height="38" rx="4" fill="#8fb8de"/><rect x="260" y="262" width="28" height="58" rx="4" fill="#17a2a2"/><rect x="300" y="240" width="28" height="80" rx="4" fill="#0b2545"/></g>
+        <path d="M345 300l14 14 28-34" stroke="#2fbf71" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="400" y="262" width="60" height="10" rx="5" fill="#c9d6e6"/><rect x="400" y="282" width="44" height="10" rx="5" fill="#c9d6e6"/>
+      </g>
+    </svg>
+  </div>
 
   <div class="hero-text">
     <p class="eyebrow">Copenhagen · BSc Computer Science · finishing February 2027</p>
@@ -68,6 +85,24 @@
   <div class="block-head">
     <h2>Me, outside the CV</h2>
     <p>The things a CV has no line for.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-text">
+      <p class="tag">How I work</p>
+      <h3>Check twice, say it plainly</h3>
+      <p>I test before I say it works, and I write down what went wrong so the next person starts ahead. When I am not sure, I ask instead of guessing. When something slips, I say so early, with a plan.</p>
+      <a class="more" href="#work">See it in my projects</a>
+    </div>
+    <div class="feature-art"><svg viewBox="0 0 420 300" aria-hidden="true"><ellipse cx="300" cy="90" rx="90" ry="64" fill="#cfe3f5"/><circle cx="90" cy="230" r="50" fill="#17a2a2" opacity=".85"/><rect x="70" y="40" width="250" height="210" rx="18" fill="#fff" stroke="#0b2545" stroke-opacity=".12"/><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M100 95l12 12 22-26" stroke="#2fbf71"/><path d="M100 150l12 12 22-26" stroke="#2fbf71"/><path d="M100 205l12 12 22-26" stroke="#17a2a2"/></g><g fill="#0b2545"><rect x="155" y="90" width="120" height="10" rx="5"/><rect x="155" y="145" width="150" height="10" rx="5"/><rect x="155" y="200" width="100" height="10" rx="5"/></g><g fill="#c9d6e6"><rect x="155" y="108" width="90" height="7" rx="3"/><rect x="155" y="163" width="110" height="7" rx="3"/><rect x="155" y="218" width="70" height="7" rx="3"/></g></svg></div>
+  </div>
+  <div class="feature flip">
+    <div class="feature-text">
+      <p class="tag">Where I am heading</p>
+      <h3>Aiming high, one checked step at a time</h3>
+      <p>I love rocket science: something that heavy leaves the ground because thousands of small things were checked. That is how I want to work, on projects where technology has to work for real people.</p>
+      <a class="more" href="#contact">Say hello</a>
+    </div>
+    <div class="feature-art"><svg viewBox="0 0 420 300" aria-hidden="true"><path d="M420 0v300H130L260 0z" fill="#0b2545"/><circle cx="90" cy="70" r="46" fill="#cfe3f5"/><ellipse cx="330" cy="250" rx="60" ry="30" fill="#17a2a2" opacity=".85"/><path d="M60 270c60 0 90-60 150-100" stroke="#8fb8de" stroke-width="3" fill="none" stroke-dasharray="6 8"/><g class="rocket" transform="translate(210 70) rotate(35)"><path d="M0-60c24 20 30 60 22 100h-44c-8-40-2-80 22-100z" fill="#fff"/><circle cx="0" cy="-15" r="10" fill="#17a2a2"/><path d="M-22 30l-18 22 18-6zM22 30l18 22-18-6z" fill="#17a2a2"/><path d="M-10 42h20l-10 28z" fill="#f5b942"/></g><g fill="#fff"><circle cx="330" cy="60" r="3"/><circle cx="370" cy="110" r="2"/><circle cx="300" cy="140" r="2.5"/></g></svg></div>
   </div>
   <div class="cards">
     <article class="card"><p class="tag">As a person</p><h3>Calm, curious, a bit stubborn</h3><p>I cook for a living, study full-time and run a home, so I have learned to stay calm when ten things land at once. I speak five languages and I like people from everywhere. When I do not understand something I keep going until I do, and then I explain it to someone else.</p></article>

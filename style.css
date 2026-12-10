@@ -1,8 +1,8 @@
 /* moods, same idea as StudyMate: classic, night, calm, energetic */
 :root, [data-theme="classic"] {
-  --bg: #f6efe4; --bg2: #efe3d2; --card: #fffaf2; --ink: #2a1418; --muted: #6f5a5d; --line: rgba(80, 20, 30, 0.14);
-  --accent: #7a1f2b; --accent2: #c0804f; --glow1: rgba(122, 31, 43, .18); --glow2: rgba(192, 128, 79, .22); --glow3: rgba(122, 31, 43, .10);
-  --on-accent: #fff8f0; --net: 122, 31, 43;
+  --bg: #f4f7fb; --bg2: #e8eef6; --card: #ffffff; --ink: #0b2545; --muted: #4f627a; --line: rgba(11, 37, 69, 0.12);
+  --accent: #0b2545; --accent2: #17a2a2; --glow1: rgba(23, 162, 162, .10); --glow2: rgba(11, 37, 69, .06); --glow3: rgba(143, 184, 222, .22);
+  --on-accent: #ffffff; --net: 11, 37, 69;
 }
 [data-theme="night"] {
   --bg: #0d1320; --bg2: #121a2b; --card: #151e31; --ink: #eef1f7; --muted: #9ba6ba; --line: rgba(255, 255, 255, 0.12);
@@ -22,7 +22,7 @@
 
 :root {
   --radius: 20px;
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --serif: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
@@ -266,3 +266,45 @@ footer { position: relative; z-index: 1; text-align: center; padding: 28px 24px 
 .cta-band { margin: 70px 0 0; padding: 30px 34px; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .cta-band p { margin: 0; font-family: var(--serif); font-size: 24px; }
 .cta-band .btn.primary { background: var(--on-accent); color: var(--accent); border-color: transparent; box-shadow: none; }
+
+/* business profile look */
+h1, h2, .brand, .week-card h3 { font-weight: 800; letter-spacing: -0.02em; }
+h1 .hl { font-style: normal; color: #0e8a8a; }
+.top { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; padding-top: 10px; padding-bottom: 10px; }
+.brand .dot { background: linear-gradient(135deg, #0b2545, #17a2a2); }
+#mainnav { gap: 30px; }
+#mainnav a { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 13.5px; font-weight: 600; color: var(--ink); border-bottom: 2px solid transparent; padding: 2px 4px; }
+#mainnav a svg { width: 20px; height: 20px; fill: none; stroke: var(--accent2); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#mainnav a:hover, #mainnav a.active { border-bottom-color: var(--accent2); }
+.hero { grid-template-columns: 1fr 1.05fr; gap: 30px; min-height: 0; padding: 60px 0 80px; }
+.hero-art { position: relative; z-index: 1; }
+.hero-art .art { width: 100%; height: auto; overflow: visible; }
+.hero-art .win { animation: floaty 6s ease-in-out infinite; transform-origin: center; }
+.hero-art .bars rect { transform-box: fill-box; transform-origin: bottom; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) both; }
+.hero-art .bars rect:nth-child(2) { animation-delay: .15s; } .hero-art .bars rect:nth-child(3) { animation-delay: .3s; } .hero-art .bars rect:nth-child(4) { animation-delay: .45s; }
+@keyframes grow { from { transform: scaleY(0); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.btn.primary { background: var(--accent); border-color: var(--accent); }
+.btn.primary:hover { background: #12365f; }
+.eyebrow { color: #5b6d85; letter-spacing: .12em; }
+.hero-text .btn:not(.primary) { background: #fff; }
+.cta-band { background: linear-gradient(120deg, #0b2545, #12467f); }
+.cta-band .btn.primary { background: var(--accent2); color: #fff; }
+.cta-band .btn.primary:hover { background: #12a0a0; }
+.card, .panel { box-shadow: 0 6px 24px rgba(11, 37, 69, .06); }
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin: 0 0 60px; }
+.feature.flip .feature-art { order: -1; }
+.feature-text h3 { font-size: 30px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; margin: 4px 0 14px; }
+.feature-text p { color: var(--muted); font-size: 17px; }
+.feature-art svg { width: 100%; height: auto; overflow: visible; }
+.feature-art .rocket { animation: fly 5s ease-in-out infinite; }
+@keyframes fly { 0%, 100% { transform: translate(210px, 70px) rotate(35deg); } 50% { transform: translate(222px, 58px) rotate(35deg); } }
+footer { background: #0b2545; color: #cfe0f2; border-top: 0; padding: 40px 24px 60px; }
+@media (max-width: 900px) {
+  #mainnav a { flex-direction: row; font-size: 15px; gap: 10px; align-items: center; justify-content: flex-start; }
+  .hero { grid-template-columns: 1fr; padding: 30px 0 40px; }
+  .hero-art { order: -1; max-width: 460px; margin: 0 auto; }
+  .feature { grid-template-columns: 1fr; gap: 24px; }
+  .feature.flip .feature-art { order: 0; }
+}
+.hero-art { order: 2; } @media (max-width: 900px) { .hero-art { order: -1; } }
