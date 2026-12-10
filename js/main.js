@@ -220,11 +220,24 @@ grid.addEventListener("click", function (e) {
   $("#modal-actions a:last-child").addEventListener("click", function (ev) { ev.preventDefault(); closeModal(); });
 });
 
-/* small illustrated header on each project card */
+/* case-style blob header on each project card */
+var BLOBS = ["M44 8c18-6 40 6 46 26s-4 40-24 48-42 2-52-16S26 14 44 8z", "M50 6c20 2 40 18 40 38S74 86 52 86 8 70 8 48 30 4 50 6z", "M30 10c20-12 54-4 62 20s-8 48-32 54S10 74 8 48 12 22 30 10z"];
+var COLS = ["#3b82f6", "#17a2a2", "#0b2545", "#8fb8de", "#12467f", "#2fbf71"];
 var ART = ['M8 38V22M18 38V14M28 38V26M38 38V10', 'M10 24h28M30 14l10 10-10 10', 'M24 8a10 10 0 100 20 10 10 0 000-20zM10 40c2-8 26-8 28 0', 'M8 12h32v24H8zM8 20h32M16 28h8', 'M24 6l16 6v10c0 10-7 16-16 20C15 38 8 32 8 22V12z', 'M12 10h24v28H12zM18 18h12M18 25h12M18 32h7'];
 $$("#work .cards > .card").forEach(function (c, i) {
   var d = document.createElement("div");
   d.className = "card-art";
-  d.innerHTML = '<svg viewBox="0 0 48 48"><path d="' + ART[i % ART.length] + '" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  d.innerHTML = '<svg viewBox="0 0 100 92"><path d="' + BLOBS[i % 3] + '" fill="' + COLS[i % COLS.length] + '"/><g transform="translate(26 22) scale(1.05)"><path d="' + ART[i % ART.length] + '" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>';
   c.insertBefore(d, c.firstChild);
 });
+
+/* contact form opens the email app */
+$("#contact-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var body = f.msg.value + "\n\n" + f.name.value + "\n" + f.email.value;
+  location.href = "mailto:jamannusrat915@gmail.com?subject=" + encodeURIComponent("Hello from " + f.name.value) + "&body=" + encodeURIComponent(body);
+});
+
+/* skills card opens the right tab */
+$$("[data-tab]").forEach(function (a) { a.addEventListener("click", function () { openTab(a.dataset.tab); }); });
