@@ -9,7 +9,7 @@
 <meta property="og:description" content="Technology, business and people. Projects with live demos inside.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -62,7 +62,7 @@
     </h1>
     <p class="lead">I am a Computer Science student in Copenhagen. I work where technology, business and people meet: understanding a problem, building something small that solves it, testing it, and explaining it in plain words.</p>
     <div class="actions">
-      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn primary" href="#contact" data-modal="contact">Get in touch</a>
       <a class="btn" href="#work">See my work</a>
     </div>
     <ul class="trust">
@@ -79,6 +79,16 @@
     <span>Problem solving</span><span>Data and analysis</span><span>Python and SQL</span><span>AI agents</span><span>Project coordination</span><span>Agile and Scrum</span><span>Communication</span><span>Operations</span><span>Five languages</span>
   </div>
 </div>
+
+<!-- WHAT I BRING -->
+<section id="bring" class="block" data-buddy="Three things I bring to a team.">
+  <div class="block-head"><h2>What I bring</h2><p>Technical understanding, a feel for business, and a way with people.</p></div>
+  <div class="bring">
+    <div class="bring-card"><div class="bring-art"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="26" rx="4" fill="#fff" stroke="#0b2545" stroke-width="2"/><path d="M18 18l-5 6 5 6M30 18l5 6-5 6M26 16l-4 16" stroke="#17a2a2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 41h16" stroke="#0b2545" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Technical understanding</h3><p>Python, SQL, Java, web and data. I can read the technical side, ask the right questions and build a working prototype.</p></div>
+    <div class="bring-card"><div class="bring-art"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38V22M18 38V14M28 38V26M38 38V10" stroke="#0b2545" stroke-width="6" stroke-linecap="round"/><path d="M8 22l10-8 10 12 10-16" stroke="#17a2a2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>A feel for business</h3><p>Operations, reporting, coordination and plain-words explanations that a manager can act on.</p></div>
+    <div class="bring-card"><div class="bring-art"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="17" r="6" fill="#0b2545"/><circle cx="33" cy="17" r="6" fill="#17a2a2"/><path d="M6 38c1-9 21-9 22 0M22 38c1-9 21-9 22 0" stroke="#0b2545" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><h3>A way with people</h3><p>Scrum Master, bar manager, trainer of new colleagues and an English speaker in five languages.</p></div>
+  </div>
+</section>
 
 <!-- ME -->
 <section id="me" class="block" data-buddy="Who I am, how I work, what I like.">
@@ -114,7 +124,7 @@
   </div>
 </section>
 
-<div class="cta-band"><p>Want to know more, or just say hello?</p><a class="btn primary" href="#contact">Get in touch</a></div>
+<div class="cta-band"><p>Want to know more, or just say hello?</p><a class="btn primary" href="#contact" data-modal="contact">Get in touch</a></div>
 
 <!-- WORK WITH LIVE DEMOS -->
 <section id="work" class="block" data-buddy="Press Try it on a card. These run in your browser, no sign-up.">
@@ -244,7 +254,7 @@
   </div>
 </section>
 
-<div class="cta-band"><p>Want to know more, or just say hello?</p><a class="btn primary" href="#contact">Get in touch</a></div>
+<div class="cta-band"><p>Want to know more, or just say hello?</p><a class="btn primary" href="#contact" data-modal="contact">Get in touch</a></div>
 
 <!-- LAB -->
 <section id="lab" class="block" data-buddy="The lab: everything else I built. Filter by what interests you.">
@@ -349,6 +359,18 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section id="faq" class="block" data-buddy="Questions people ask me.">
+  <div class="block-head"><h2>Questions you might have</h2><p>Short answers.</p></div>
+  <div class="faq">
+    <details><summary>What kind of role are you looking for?</summary><p>A full-time role where technical understanding and working with people both count: consulting, analysis, project or operations coordination, customer success, or a junior business and technology position.</p></details>
+    <details><summary>When can you start?</summary><p>I finish my BSc in February 2027 and I am available for full-time work around then. Let's talk about the exact date.</p></details>
+    <details><summary>Where can you work?</summary><p>In Copenhagen or elsewhere in Denmark, or abroad. I work in English every day and I speak Danish at an intermediate level.</p></details>
+    <details><summary>Are you only a developer?</summary><p>No. I can code and I like it, but my best work is where technology meets business and people: understanding the problem first, then building the small thing that fixes it.</p></details>
+    <details><summary>Can I see how you work?</summary><p>Yes. Every project in the lab is on GitHub with a README that says what worked and what did not, and the demos above run live in your browser.</p></details>
+  </div>
+</section>
+
 <section id="contact" class="block contact" data-buddy="Say hello. A short call is the fastest way.">
   <h2>Let's talk</h2>
   <p>A short call is the quickest way to see if we would work well together. I tailor my CV to each role, so ask and I will send the one that fits.</p>
@@ -376,6 +398,16 @@
     <path d="M32 52 Q40 58 48 52" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
   </svg>
   <button class="pip-x" id="pip-off" aria-label="Hide Pip" title="Hide Pip">×</button>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-x" id="modal-x" aria-label="Close">×</button>
+    <div class="modal-art" id="modal-art"></div>
+    <h3 id="modal-title"></h3>
+    <p id="modal-text"></p>
+    <div class="actions" id="modal-actions"></div>
+  </div>
 </div>
 
 <!-- command palette -->

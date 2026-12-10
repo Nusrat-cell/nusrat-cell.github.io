@@ -186,3 +186,45 @@ addEventListener("keydown", function (e) {
 
 /* ---------- demos and 3D ---------- */
 initDemos();
+
+/* ---------- pop-ups ---------- */
+var modal = $("#modal");
+function openModal(o) {
+  $("#modal-title").textContent = o.title;
+  $("#modal-text").textContent = o.text;
+  $("#modal-art").innerHTML = o.art || "";
+  $("#modal-actions").innerHTML = o.actions.map(function (a, i) {
+    return '<a class="btn ' + (i === 0 ? "primary" : "") + '" href="' + a[1] + '"' + (a[1].indexOf("http") === 0 ? ' target="_blank" rel="noopener"' : "") + ">" + a[0] + "</a>";
+  }).join("");
+  modal.hidden = false; document.body.style.overflow = "hidden";
+  $("#modal-x").focus();
+}
+function closeModal() { modal.hidden = true; document.body.style.overflow = ""; }
+$("#modal-x").addEventListener("click", closeModal);
+modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+var MAIL = '<svg viewBox="0 0 120 80"><rect x="12" y="14" width="96" height="56" rx="8" fill="#fff" stroke="#0b2545" stroke-width="3"/><path d="M14 20l46 32 46-32" fill="none" stroke="#17a2a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var CODE = '<svg viewBox="0 0 120 80"><rect x="12" y="10" width="96" height="60" rx="8" fill="#fff" stroke="#0b2545" stroke-width="3"/><path d="M44 28l-14 12 14 12M76 28l14 12-14 12M66 24l-12 32" fill="none" stroke="#17a2a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$$("[data-modal=contact]").forEach(function (b) {
+  b.addEventListener("click", function (e) {
+    e.preventDefault();
+    openModal({ title: "Let's talk", text: "A short call is the quickest way to see if we would work well together. Pick whichever is easiest for you.", art: MAIL,
+      actions: [["Email me", "mailto:jamannusrat915@gmail.com?subject=Hello%20Nusrat"], ["LinkedIn", "https://www.linkedin.com/in/nusratjaman"], ["GitHub", "https://github.com/Nusrat-cell"]] });
+  });
+});
+grid.addEventListener("click", function (e) {
+  var a = e.target.closest("a"); if (!a) return;
+  e.preventDefault();
+  openModal({ title: a.querySelector("b").textContent, text: a.querySelector("span").textContent + " The README says what worked and what did not.", art: CODE,
+    actions: [["Open on GitHub", a.href], ["Close", "#"]] });
+  $("#modal-actions a:last-child").addEventListener("click", function (ev) { ev.preventDefault(); closeModal(); });
+});
+
+/* small illustrated header on each project card */
+var ART = ['M8 38V22M18 38V14M28 38V26M38 38V10', 'M10 24h28M30 14l10 10-10 10', 'M24 8a10 10 0 100 20 10 10 0 000-20zM10 40c2-8 26-8 28 0', 'M8 12h32v24H8zM8 20h32M16 28h8', 'M24 6l16 6v10c0 10-7 16-16 20C15 38 8 32 8 22V12z', 'M12 10h24v28H12zM18 18h12M18 25h12M18 32h7'];
+$$("#work .cards > .card").forEach(function (c, i) {
+  var d = document.createElement("div");
+  d.className = "card-art";
+  d.innerHTML = '<svg viewBox="0 0 48 48"><path d="' + ART[i % ART.length] + '" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  c.insertBefore(d, c.firstChild);
+});
