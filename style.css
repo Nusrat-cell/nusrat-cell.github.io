@@ -1,3 +1,10 @@
+@font-face { font-family: "Outfit"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/outfit-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 700; font-style: normal; font-display: swap; src: url("assets/fonts/outfit-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 800; font-style: normal; font-display: swap; src: url("assets/fonts/outfit-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/nunito-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/nunito-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("assets/fonts/nunito-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("assets/fonts/nunito-sans-latin-800-normal.woff2") format("woff2"); }
 /* moods, same idea as StudyMate: classic, night, calm, energetic */
 :root, [data-theme="classic"] {
   --bg: #f4f7fb; --bg2: #e8eef6; --card: #ffffff; --ink: #0b2545; --muted: #4f627a; --line: rgba(11, 37, 69, 0.12);
@@ -22,8 +29,8 @@
 
 :root {
   --radius: 20px;
-  --serif: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --sans: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --serif: "Outfit", "Segoe UI", system-ui, sans-serif;
+  --sans: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
