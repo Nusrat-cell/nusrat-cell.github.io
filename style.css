@@ -257,3 +257,12 @@ footer { position: relative; z-index: 1; text-align: center; padding: 28px 24px 
   .cards { grid-template-columns: 1fr; }
   .bubble { max-width: 170px; font-size: 12.5px; }
 }
+
+/* business-style trust row and call-to-action bands */
+.trust { list-style: none; padding: 0; margin: 38px 0 0; display: flex; flex-wrap: wrap; gap: 14px 28px; }
+.trust li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--muted); }
+.trust svg { width: 38px; height: 38px; padding: 8px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 10%, transparent); fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.trust b { font-family: var(--serif); font-size: 20px; color: var(--ink); }
+.cta-band { margin: 70px 0 0; padding: 30px 34px; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.cta-band p { margin: 0; font-family: var(--serif); font-size: 24px; }
+.cta-band .btn.primary { background: var(--on-accent); color: var(--accent); border-color: transparent; box-shadow: none; }
