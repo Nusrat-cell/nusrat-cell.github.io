@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusrat Jaman | Implementation, onboarding and technology</title>
+<meta name="description" content="Computer Science graduate in Copenhagen. I build small, tested tools for the weeks after a contract is signed: onboarding, rollout, integrations and training.">
+<meta property="og:title" content="Nusrat Jaman">
+<meta property="og:description" content="Computer Science graduate who makes new software work for the people who use it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#top">Nusrat Jaman</a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false">Menu</button>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Copenhagen · BSc Computer Science, finishing February 2027</p>
+    <h1>I make new software work for the people who have to use it.</h1>
+    <p class="lead">I build small, tested tools for the weeks after a contract is signed: checking a customer's setup, planning the rollout, wiring integrations, training the team and keeping an eye on adoption. I am looking for a full-time role where that is the job.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn" href="assets/Nusrat_Jaman_CV.pdf">Download CV</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/nusratjaman">LinkedIn</a>
+    </div>
+    <ul class="facts">
+      <li><strong>20+</strong> projects on GitHub</li>
+      <li><strong>5</strong> languages</li>
+      <li><strong>2</strong> years in hospitality</li>
+    </ul>
+  </div>
+  <figure class="portrait">
+    <img src="assets/nusrat.jpg" alt="Portrait of Nusrat Jaman" width="360" height="450">
+  </figure>
+</section>
+
+<section id="work" class="block">
+  <div class="block-head">
+    <h2>Selected work</h2>
+    <p>Every project has a README that says what worked and what did not. The data in them is made up, the checks are real.</p>
+  </div>
+
+  <div class="cards">
+
+    <article class="card">
+      <p class="tag">Compliance onboarding</p>
+      <h3>Merchant Onboarding Kit</h3>
+      <p>Works through the day of an onboarding associate: documents by business type, ID expiry and name match, company number checksums, duplicate cases, and screening against a watchlist, politically exposed persons and higher risk industries. A risky case never reaches ready.</p>
+      <p class="learned"><strong>What I learned:</strong> my first version let a cash heavy business show as ready, and my first name check missed a hit because the owner's name was spelled differently on the ID. Both fixed.</p>
+      <p class="stack">Python · 12 tests</p>
+      <a class="more" href="https://github.com/Nusrat-cell/merchant-onboarding-kit">View on GitHub</a>
+    </article>
+
+    <article class="card">
+      <p class="tag">AI agent</p>
+      <h3>Governed Metrics Agent</h3>
+      <p>Answers business questions about retail numbers and is not allowed to make anything up. The model only fills in a form, it never writes SQL, and access rules and validation sit between the model and the data. Every answer comes with its definition and caveats.</p>
+      <p class="learned"><strong>What I learned:</strong> I wrote 63 test questions next to the planner and it got all 63, which told me nothing. A second set of 20, phrased the way a colleague would, scored 7.</p>
+      <p class="stack">Python · SQL · LLM · Streamlit · 48 tests</p>
+      <a class="more" href="https://github.com/Nusrat-cell/governed-metrics-agent">View on GitHub</a>
+    </article>
+
+    <article class="card">
+      <p class="tag">Go-live</p>
+      <h3>Check-in Integration Kit</h3>
+      <p>For the week before a visitor sign-in system goes live: checks each site (iPad version, label printer, network), checks integrations, sends signed webhook events with sensible retries, and builds the dated go-live plan and training sessions.</p>
+      <p class="learned"><strong>What I learned:</strong> a 401 should stop at once and tell the customer's IT to check the signing secret. Retrying it four times only fills their logs.</p>
+      <p class="stack">Python · Webhooks · 13 tests</p>
+      <a class="more" href="https://github.com/Nusrat-cell/checkin-integration-kit">View on GitHub</a>
+    </article>
+
+    <article class="card">
+      <p class="tag">Rollout</p>
+      <h3>Hotel Rollout Kit</h3>
+      <p>Checks a hotel's staff import before it goes into a platform, checks the rota template against rest and weekly hour rules, plans training by role and department, and tracks who has been trained for the weekly follow-up call.</p>
+      <p class="learned"><strong>What I learned:</strong> one flat list of findings made a good import look like a disaster. Splitting it into block, fix and note made it readable.</p>
+      <p class="stack">Python · 13 tests</p>
+      <a class="more" href="https://github.com/Nusrat-cell/hotel-rollout-kit">View on GitHub</a>
+    </article>
+
+    <article class="card">
+      <p class="tag">Privacy platform rollout</p>
+      <h3>Privacy Onboarding Kit</h3>
+      <p>The stretch between "we signed the contract" and "the team can run this without us" for a GDPR platform: checks a register of processing activities, screens for impact assessments, tracks requests against the one month clock and shows a weekly red, amber and green plan.</p>
+      <p class="stack">Python · GDPR</p>
+      <a class="more" href="https://github.com/Nusrat-cell/privacy-onboarding-kit">View on GitHub</a>
+    </article>
+
+    <article class="card">
+      <p class="tag">Thesis project</p>
+      <h3>StudyMate</h3>
+      <p>An AI study app for computer science students with chat, flashcards, quizzes and progress tracking. Designed, built, tested and documented by me for my BSc thesis.</p>
+      <p class="stack">Python · Flask · SQL · AI</p>
+    </article>
+
+  </div>
+
+  <p class="all-repos">More, including data engineering, migration and support tooling: <a href="https://github.com/Nusrat-cell?tab=repositories">all repositories on GitHub</a>.</p>
+</section>
+
+<section id="experience" class="block">
+  <div class="block-head"><h2>Experience</h2></div>
+  <ol class="timeline">
+    <li>
+      <p class="when">Jun 2026 to now</p>
+      <h3>Chef <span>Hereford Beefstouw, Copenhagen</span></h3>
+      <p>Part of a busy restaurant kitchen team.</p>
+    </li>
+    <li>
+      <p class="when">Dec 2025 to Mar 2026</p>
+      <h3>Software Developer Intern <span>Juris Legal, Copenhagen</span></h3>
+      <p>Reproduced issues reported on a live platform, fixed and tested them, documented each change and explained it in plain words to colleagues who were not technical. Jira and GitLab.</p>
+    </li>
+    <li>
+      <p class="when">Aug 2024 to Aug 2026</p>
+      <h3>Bar Manager <span>Cafe FIK-RET, Soborg</span></h3>
+      <p>Grew from runner to Bar Manager while studying full-time and managing a family. Led busy services and trained new staff.</p>
+    </li>
+    <li>
+      <p class="when">Aug 2024 to now</p>
+      <h3>Programming Collaborator <span>Coding Club, Niels Brock</span></h3>
+      <p>Helps fellow students debug Java and Python code and talks them through each step.</p>
+    </li>
+    <li>
+      <p class="when">BSc module CTEC2713</p>
+      <h3>Scrum Master <span>Agile team project, Niels Brock</span></h3>
+      <p>Ran planning, stand-ups and retrospectives, tracked risks and cleared blockers early. Highest mark for the role.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="skills" class="block">
+  <div class="block-head"><h2>Skills</h2></div>
+  <div class="skills">
+    <div>
+      <h3>Implementation and onboarding</h3>
+      <p>Customer onboarding, configuration, requirements, go-live plans, handover to support, training plans, adoption tracking.</p>
+    </div>
+    <div>
+      <h3>Technical</h3>
+      <p>Python, SQL, Java, Git, GitLab, Jira, integrations (REST, webhooks), data migration, testing, Excel.</p>
+    </div>
+    <div>
+      <h3>Data and AI</h3>
+      <p>Governed analytics, evaluation sets, LLM agents with guardrails, Power BI, data quality checks.</p>
+    </div>
+    <div>
+      <h3>Compliance</h3>
+      <p>KYC document checks, watchlist and PEP screening, GDPR registers and request deadlines.</p>
+    </div>
+    <div>
+      <h3>People</h3>
+      <p>Agile and Scrum, explaining technical choices in plain words, leading a shift, training new staff.</p>
+    </div>
+    <div>
+      <h3>Languages</h3>
+      <p>English (fluent), Bangla (native), Danish (intermediate), Hindi (spoken), Arabic (reading).</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="block about">
+  <div class="block-head"><h2>About</h2></div>
+  <div class="about-grid">
+    <div>
+      <p>I study BSc (Hons) Computer Science at Niels Brock Copenhagen Business College with De Montfort University. The programme is taught in English and finishes in February 2027.</p>
+      <p>I do not want to be only a developer. The part of technology I like best is where it meets people: a customer who is unsure on day one and confident by week six. Working a bar and a kitchen while I studied taught me to stay calm when plans change and to keep people informed.</p>
+      <p>I am looking for a full-time role in implementation, onboarding, consulting, project coordination, customer success or a junior business and technology position, in Denmark or abroad.</p>
+    </div>
+    <aside class="edu">
+      <h3>Education</h3>
+      <p><strong>BSc (Hons) Computer Science</strong><br>Niels Brock Copenhagen Business College / De Montfort University<br>Jan 2024 to Jan 2027</p>
+      <p class="small">Database Design and Implementation, Big Data and Machine Learning, Agile Development, Development Project.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="contact" class="block contact">
+  <h2>Let's talk</h2>
+  <p>A short call is the quickest way to see if I can be useful.</p>
+  <div class="actions center">
+    <a class="btn primary" href="mailto:jamannusrat915@gmail.com">jamannusrat915@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/nusratjaman">LinkedIn</a>
+    <a class="btn" href="https://github.com/Nusrat-cell">GitHub</a>
+    <a class="btn" href="assets/Nusrat_Jaman_CV.pdf">CV (PDF)</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Nusrat Jaman · Copenhagen, Denmark</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
