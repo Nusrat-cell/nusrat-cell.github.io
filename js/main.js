@@ -5,17 +5,6 @@ var $$ = function (s, r) { return Array.prototype.slice.call((r || document).que
 var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 var GH = "https://github.com/Nusrat-cell/";
 
-/* ---------- theme ---------- */
-function setTheme(t) {
-  document.documentElement.dataset.theme = t;
-  $$(".themes button").forEach(function (b) { b.classList.toggle("on", b.dataset.theme === t); });
-  try { localStorage.setItem("mood", t); } catch (e) {}
-}
-var saved = "classic";
-try { saved = localStorage.getItem("mood") || "classic"; } catch (e) {}
-setTheme(saved);
-$$(".themes button").forEach(function (b) { b.addEventListener("click", function () { setTheme(b.dataset.theme); say("Mood: " + b.title + "."); }); });
-
 /* ---------- headline words ---------- */
 var h1 = $("h1.split");
 if (h1) {
@@ -91,26 +80,6 @@ $$(".card").forEach(function (c) {
 var tr = $(".track");
 if (tr) tr.innerHTML += tr.innerHTML;
 
-/* ---------- six weeks ---------- */
-var WEEKS = [
-  { t: "Handover", p: "The sales team passes on what was promised. I read it before anyone calls the customer, so nothing said in the sale gets lost.", l: ["Read the contract and the notes", "List what was promised and by when", "Name the customer's one real goal"], tool: "Project control pack", repo: "project-control-pack", rag: "Green" },
-  { t: "Kick-off", p: "One call with the customer. The goal, who does what, and the date everything is judged against.", l: ["Plan, critical path and risks on one page", "Agree who owns each step on their side", "Book the weekly check-in now"], tool: "Project control pack", repo: "project-control-pack", rag: "Green" },
-  { t: "Data in", p: "Their files arrive in their own format. The tool checks them before they touch the system, and tells the customer in plain words what to fix.", l: ["Map columns, units and dates", "Block, fix or note, three clear outcomes", "Send one list of fixes, not twenty emails"], tool: "Air cargo onboarding", repo: "air-cargo-onboarding", rag: "Amber" },
-  { t: "Integrations", p: "Their system talks to ours. When it does not, the message says whose side the problem is on and what to check.", l: ["Retry only what can succeed", "Stop on a rejected key and say so", "Give their IT a short checklist"], tool: "Integration hub", repo: "integration-hub", rag: "Amber" },
-  { t: "Training", p: "People learn what they will touch on day one, in small groups, by department. Not a two hour tour of every screen.", l: ["Who still needs training, by department", "Groups of 8 with a fixed agenda", "A one page cheat sheet per role"], tool: "Hotel rollout kit", repo: "hotel-rollout-kit", rag: "Green" },
-  { t: "Go-live", p: "A calm day. A checklist, a named person on call, and the first answers ready for the questions everyone asks.", l: ["Rota checked against the rest rule", "Support route written down", "First day report sent in the evening"], tool: "Hotel rollout kit", repo: "hotel-rollout-kit", rag: "Green" },
-  { t: "Follow-up", p: "Two weeks later I look at what was actually used, not what was promised. The numbers decide what happens next.", l: ["Who is using which feature", "Open requests with an owner and a date", "A short note to the customer and to my own team"], tool: "Governed metrics agent", repo: "batch-kpis", rag: "Green" }
-];
-function showWeek(i) {
-  var w = WEEKS[i];
-  $("#week-card").innerHTML =
-    '<div><span class="rag"><i></i>Status: ' + w.rag + '</span><h3>Week ' + i + ". " + w.t + "</h3><p>" + w.p + "</p><ul>" +
-    w.l.map(function (x) { return "<li>" + x + "</li>"; }).join("") + '</ul></div><div class="tool"><small>Backed by</small><a href="' + GH + w.repo + '">' + w.tool + "</a><p style=\"margin:8px 0 0;font-size:14px\">Built and tested. Open the repository to see the code and the README.</p></div>";
-  $$(".wk").forEach(function (b) { b.classList.toggle("on", +b.dataset.i === i); });
-}
-$$(".wk").forEach(function (b) { b.addEventListener("click", function () { showWeek(+b.dataset.i); }); });
-showWeek(0);
-
 /* ---------- lab ---------- */
 var LAB = [
   ["air-cargo-onboarding", "Air cargo onboarding", "Takes a client's shipment file and maps columns, units and dates. Four messy test files.", "onboard"],
@@ -184,8 +153,7 @@ $$("[data-buddy]").forEach(function (s) { bio.observe(s); });
 var ITEMS = [
   ["Live demo: merchant check", "#kyc"], ["Live demo: webhook retries", "#hook"], ["Live demo: governed agent", "#agent"],
   ["Live demo: hotel rota", "#hotel"], ["Live demo: GDPR clock", "#gdpr"], ["StudyMate", "#sm"],
-  ["Six weeks timeline", "#journey"], ["The lab", "#lab"], ["About me", "#dossier"], ["Contact", "#contact"],
-  ["Mood: Classic", "t:classic"], ["Mood: Night", "t:night"], ["Mood: Calm", "t:calm"], ["Mood: Energetic", "t:energy"],
+  ["Me, outside the CV", "#me"], ["The lab", "#lab"], ["About me", "#dossier"], ["Contact", "#contact"],
   ["GitHub", "https://github.com/Nusrat-cell"], ["LinkedIn", "https://www.linkedin.com/in/nusratjaman"]
 ];
 var pal = $("#palette"), pin = $("#pal-in"), pl = $("#pal-list"), sel = 0, shown = [];
@@ -201,7 +169,6 @@ function run(i) {
   if (!i) return; closePal();
   var v = i[1];
   if (v[0] === "#") { var el = $(v); if (el) { el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); var d = el.querySelector("details"); if (d) d.open = true; } }
-  else if (v.indexOf("t:") === 0) setTheme(v.slice(2));
   else window.open(v, "_blank", "noopener");
 }
 $("#palette-btn").addEventListener("click", openPal);

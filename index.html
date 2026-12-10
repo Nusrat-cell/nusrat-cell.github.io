@@ -20,19 +20,13 @@
 <header class="top" id="top">
   <a class="brand" href="#top"><span class="dot"></span>Nusrat Jaman</a>
   <nav id="mainnav">
+    <a href="#me">Me</a>
     <a href="#work">Work</a>
-    <a href="#journey">Six weeks</a>
     <a href="#lab">Lab</a>
-    <a href="#dossier">About me</a>
+    <a href="#dossier">Details</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="tools">
-    <div class="themes" role="group" aria-label="Choose a mood">
-      <button data-theme="classic" class="on" title="Classic"></button>
-      <button data-theme="night" title="Night"></button>
-      <button data-theme="calm" title="Calm"></button>
-      <button data-theme="energy" title="Energetic"></button>
-    </div>
     <button class="kbd" id="palette-btn" title="Jump to anything"><span>Jump to</span> <kbd>Ctrl K</kbd></button>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false">Menu</button>
   </div>
@@ -42,17 +36,17 @@
 
 <!-- HERO -->
 <section class="hero" id="hero">
-  <canvas id="stage3d" aria-label="A 3D relief of Nusrat's portrait inside a network of connected nodes"></canvas>
-  <img class="fallback-photo" src="assets/nusrat.jpg" alt="Portrait of Nusrat Jaman" width="360" height="450">
+  <canvas id="stage3d" aria-hidden="true"></canvas>
 
   <div class="hero-text">
     <p class="eyebrow">Copenhagen · BSc Computer Science · finishing February 2027</p>
     <h1 class="split" aria-label="I make new software work for the people who have to use it.">
       <span>I</span> <span>make</span> <span>new</span> <span>software</span> <span class="hl">work</span> <span class="hl">for</span> <span class="hl">the</span> <span class="hl">people</span> <span>who</span> <span>have</span> <span>to</span> <span>use</span> <span>it.</span>
     </h1>
-    <p class="lead">I build small, tested tools for the weeks after a contract is signed: checking a customer's setup, planning the rollout, wiring integrations, training the team and watching adoption. Every project below has a live demo you can try.</p>
+    <p class="lead">I am a Computer Science student in Copenhagen who likes the place where technology meets people. I build small, tested things, write down what went wrong, and explain it in plain words.</p>
     <div class="actions">
-      <a class="btn primary" href="#work">Try the demos</a>
+      <a class="btn primary" href="#me">Meet me</a>
+      <a class="btn" href="#work">See my work</a>
       <a class="btn" href="#contact">Get in touch</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/nusratjaman">LinkedIn</a>
     </div>
@@ -64,9 +58,8 @@
   </div>
 
   <div class="chips" aria-hidden="true">
-    <span class="chip c1">Python</span><span class="chip c2">Onboarding</span><span class="chip c3">AI agents</span><span class="chip c4">SQL</span><span class="chip c5">Go-live</span>
+    <span class="chip c1">Python</span><span class="chip c2">Onboarding</span><span class="chip c3">AI agents</span><span class="chip c4">SQL</span><span class="chip c5">Rockets</span>
   </div>
-  <p class="drag-hint" aria-hidden="true">Move your mouse over the portrait</p>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -75,6 +68,22 @@
     <span>Implementation</span><span>Onboarding</span><span>Integrations</span><span>Training</span><span>KYC checks</span><span>GDPR</span><span>AI agents</span><span>Data quality</span><span>Agile and Scrum</span>
   </div>
 </div>
+
+<!-- ME -->
+<section id="me" class="block" data-buddy="Who I am, how I work, what I like.">
+  <div class="block-head">
+    <h2>Me, outside the CV</h2>
+    <p>The things a CV has no line for.</p>
+  </div>
+  <div class="cards">
+    <article class="card"><p class="tag">As a person</p><h3>Calm, curious, a bit stubborn</h3><p>I cook for a living, study full-time and run a home, so I have learned to stay calm when ten things land at once. I speak five languages and I like people from everywhere. When I do not understand something I keep going until I do, and then I explain it to someone else.</p></article>
+    <article class="card"><p class="tag">As a colleague</p><h3>The one who clears the blockers</h3><p>As Scrum Master I looked for what was stuck before anyone had to ask. I train new people patiently, I say "I do not know yet, I will find out" instead of guessing, and I tell the team early when something is going wrong, not late when it is bigger.</p></article>
+    <article class="card"><p class="tag">Work ethics</p><h3>Honest first, then fast</h3><p>I test before I say it works. Every project I publish has a README that says what worked and what did not. I would rather give a smaller thing that is true than a bigger thing that is half right. I write things down so the next person does not start from zero.</p></article>
+    <article class="card"><p class="tag">Interests</p><h3>Rocket science and other big things</h3><p>I love rocket science: something that heavy leaves the ground because thousands of small things were checked and rechecked. I like that way of thinking. Also: cooking, teaching English, languages, and building study tools I would want to use myself, like StudyMate.</p></article>
+    <article class="card"><p class="tag">In five years</p><h3>Where I see myself</h3><p>Leading customer projects where technology has to work for real people, in a team I trust and that trusts me, and growing from doing the work to guiding others through it. Somewhere I can keep learning, in Denmark or abroad. Still cooking for friends on Sundays.</p></article>
+    <article class="card"><p class="tag">Small things I care about</p><h3>Small, deep, nice</h3><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:15.5px;line-height:1.7"><li>Error messages that say what to do next</li><li>A question instead of an accusation: "is this a swap you agreed?"</li><li>Asking back when I am not sure, not guessing</li><li>A thank-you in the last line of a handover</li><li>Leaving the kitchen cleaner than I found it</li></ul></article>
+  </div>
+</section>
 
 <!-- WORK WITH LIVE DEMOS -->
 <section id="work" class="block" data-buddy="Press Try it on a card. These run in your browser, no sign-up.">
@@ -204,24 +213,6 @@
   </div>
 </section>
 
-<!-- SIX WEEKS -->
-<section id="journey" class="block" data-buddy="This is how I would run your first customer. Click a week.">
-  <div class="block-head">
-    <h2>Your first customer, in six weeks</h2>
-    <p>How I would run a rollout, and which of my tools backs each step. Click a week.</p>
-  </div>
-  <div class="weeks" id="weeks">
-    <button class="wk on" data-i="0"><b>0</b><span>Handover</span></button>
-    <button class="wk" data-i="1"><b>1</b><span>Kick-off</span></button>
-    <button class="wk" data-i="2"><b>2</b><span>Data in</span></button>
-    <button class="wk" data-i="3"><b>3</b><span>Integrations</span></button>
-    <button class="wk" data-i="4"><b>4</b><span>Training</span></button>
-    <button class="wk" data-i="5"><b>5</b><span>Go-live</span></button>
-    <button class="wk" data-i="6"><b>6</b><span>Follow-up</span></button>
-  </div>
-  <div class="week-card" id="week-card" aria-live="polite"></div>
-</section>
-
 <!-- LAB -->
 <section id="lab" class="block" data-buddy="The lab: everything else I built. Filter by what interests you.">
   <div class="block-head">
@@ -242,8 +233,8 @@
 <!-- DOSSIER -->
 <section id="dossier" class="block" data-buddy="The details are in these tabs. Pick one.">
   <div class="block-head">
-    <h2>About me</h2>
-    <p>Pick a tab. This is the CV in a form you can poke at.</p>
+    <h2>The details</h2>
+    <p>Pick a tab: experience, skills, languages, education.</p>
   </div>
   <div class="tabs" id="tabs" role="tablist">
     <button class="tab on" data-p="about">About</button>
@@ -252,7 +243,6 @@
     <button class="tab" data-p="lang">Languages</button>
     <button class="tab" data-p="edu">Education</button>
     <button class="tab" data-p="course">Coursework</button>
-    <button class="tab" data-p="beyond">Beyond the screen</button>
     <button class="tab" data-p="refs">References</button>
   </div>
 
@@ -309,15 +299,6 @@
       </ul>
     </div>
 
-    <div class="panel" id="p-beyond">
-      <div class="cards four">
-        <article class="card mini"><div class="icon">01</div><h3>In the kitchen</h3><p>I cook for a living now. Prep, timing and staying calm when ten things land at once is the same skill as a go-live week.</p></article>
-        <article class="card mini"><div class="icon">02</div><h3>Explaining things</h3><p>I like it when someone says "oh, now I get it". I do it with fellow students in the Coding Club and with colleagues who are not technical.</p></article>
-        <article class="card mini"><div class="icon">03</div><h3>Making small tools</h3><p>I build things to understand them, then write down what went wrong along the way. This site is one of them.</p></article>
-        <article class="card mini"><div class="icon">04</div><h3>Five languages</h3><p>Bangla at home, English at work and university, Danish in the city, Hindi with friends, Arabic for reading.</p></article>
-      </div>
-    </div>
-
     <div class="panel" id="p-refs">
       <p>Two academic references: the Dean of Academic Affairs and a lecturer in Agile Development, both at Niels Brock. Names, letters and contact details on request.</p>
     </div>
@@ -326,7 +307,7 @@
 
 <section id="contact" class="block contact" data-buddy="Say hello. A short call is the fastest way.">
   <h2>Let's talk</h2>
-  <p>A short call is the quickest way to see if I can be useful. My CV is tailored to each role, so ask and I will send the one that fits.</p>
+  <p>A short call is the quickest way to see if we would work well together. I tailor my CV to each role, so ask and I will send the one that fits.</p>
   <div class="actions center">
     <a class="btn primary" href="mailto:jamannusrat915@gmail.com?subject=Your%20CV">jamannusrat915@gmail.com</a>
     <a class="btn" href="https://www.linkedin.com/in/nusratjaman">LinkedIn</a>

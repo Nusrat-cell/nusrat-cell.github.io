@@ -143,7 +143,6 @@ export function startHero(canvas, opts) {
   var mat = new THREE.ShaderMaterial({ uniforms: uniforms, vertexShader: VERT, fragmentShader: FRAG, transparent: true, side: THREE.DoubleSide });
   var plane = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 3.0, 200, 250), mat);
   plane.position.y = -0.05;
-  bust.add(plane);
 
   // soft shadow on the "floor" under the bust
   var sc = document.createElement("canvas"); sc.width = sc.height = 128;
@@ -153,14 +152,8 @@ export function startHero(canvas, opts) {
   sx.fillStyle = sg; sx.fillRect(0, 0, 128, 128);
   var shadow = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 0.7), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
   shadow.position.set(0, -1.6, -0.2);
-  scene.add(shadow);
 
-  new THREE.TextureLoader().load(opts.photo, function (tex) {
-    tex.colorSpace = THREE.NoColorSpace; // sample raw values, convert on output
-    tex.anisotropy = 4;
-    uniforms.map.value = tex;
-    canvas.classList.add("ready");
-  });
+  canvas.classList.add("ready");
 
   // ---- theme colours ----
   function applyTheme() {
