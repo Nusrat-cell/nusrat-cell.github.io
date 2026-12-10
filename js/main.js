@@ -203,8 +203,8 @@ function closeModal() { modal.hidden = true; document.body.style.overflow = ""; 
 $("#modal-x").addEventListener("click", closeModal);
 modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
 addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
-var MAIL = '<svg viewBox="0 0 120 80"><rect x="12" y="14" width="96" height="56" rx="8" fill="#fff" stroke="#0b2545" stroke-width="3"/><path d="M14 20l46 32 46-32" fill="none" stroke="#17a2a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-var CODE = '<svg viewBox="0 0 120 80"><rect x="12" y="10" width="96" height="60" rx="8" fill="#fff" stroke="#0b2545" stroke-width="3"/><path d="M44 28l-14 12 14 12M76 28l14 12-14 12M66 24l-12 32" fill="none" stroke="#17a2a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var MAIL = '<svg viewBox="0 0 120 80"><rect x="12" y="14" width="96" height="56" rx="8" fill="#fff" stroke="#111111" stroke-width="3"/><path d="M14 20l46 32 46-32" fill="none" stroke="#ff5757" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var CODE = '<svg viewBox="0 0 120 80"><rect x="12" y="10" width="96" height="60" rx="8" fill="#fff" stroke="#111111" stroke-width="3"/><path d="M44 28l-14 12 14 12M76 28l14 12-14 12M66 24l-12 32" fill="none" stroke="#ff5757" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 $$("[data-modal=contact]").forEach(function (b) {
   b.addEventListener("click", function (e) {
     e.preventDefault();
@@ -222,7 +222,7 @@ grid.addEventListener("click", function (e) {
 
 /* case-style blob header on each project card */
 var BLOBS = ["M44 8c18-6 40 6 46 26s-4 40-24 48-42 2-52-16S26 14 44 8z", "M50 6c20 2 40 18 40 38S74 86 52 86 8 70 8 48 30 4 50 6z", "M30 10c20-12 54-4 62 20s-8 48-32 54S10 74 8 48 12 22 30 10z"];
-var COLS = ["#3b82f6", "#17a2a2", "#0b2545", "#8fb8de", "#12467f", "#2fbf71"];
+var COLS = ["#3b82f6", "#ff5757", "#111111", "#f5b5ab", "#2b2b2b", "#2fbf71"];
 var ART = ['M8 38V22M18 38V14M28 38V26M38 38V10', 'M10 24h28M30 14l10 10-10 10', 'M24 8a10 10 0 100 20 10 10 0 000-20zM10 40c2-8 26-8 28 0', 'M8 12h32v24H8zM8 20h32M16 28h8', 'M24 6l16 6v10c0 10-7 16-16 20C15 38 8 32 8 22V12z', 'M12 10h24v28H12zM18 18h12M18 25h12M18 32h7'];
 $$("#work .cards > .card").forEach(function (c, i) {
   var d = document.createElement("div");
@@ -241,3 +241,14 @@ $("#contact-form").addEventListener("submit", function (e) {
 
 /* skills card opens the right tab */
 $$("[data-tab]").forEach(function (a) { a.addEventListener("click", function () { openTab(a.dataset.tab); }); });
+
+/* rotating highlighted word in the headline */
+(function () {
+  var el = $("#rot"); if (!el || reduce) return;
+  var words = ["Technology", "Data", "Automation", "Projects"], i = 0;
+  setInterval(function () {
+    i = (i + 1) % words.length;
+    el.textContent = words[i];
+    el.classList.toggle("green", i % 2 === 1);
+  }, 2400);
+})();
